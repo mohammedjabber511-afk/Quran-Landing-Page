@@ -1,0 +1,80 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.Hero-Card{
+    width: 400px;
+    margin: auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    border-width: 4px;
+    border-style: solid;
+    border-color: blue;
+    text-align: center;
+}
+
+.Hero-HR{
+    width: 350px;
+    margin: auto;
+}
+
+.left1{
+    width: 185px;
+    margin: 0px;
+}
+
+.left2{
+    width: 225px;
+    margin: 0px;
+}
+
+.left3{
+    width: 150px;
+    margin: 0px;
+}
+
+.left4{
+    width: 100px;
+    margin: 0px;
+}
+
+.Featured-Surahs{
+    padding: 15px;
+    width: 250px;
+    background-color: white;
+    border: 4px solid black;
+    border-radius: 12px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+    text-align: center;
+}
+
+.Featured-Surahs:hover{
+    transform: translateY(-8px) scale(1.02);
+}
+
+.Main-DIV{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+
+a{
+    color: red;
+}
+
+button{
+    background-color: black;
+    border-radius: 20px;
+    color: white;
+}
